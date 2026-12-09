@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            width: 100%;
+            height: 800px;
+            background-image: url(../../Picture/forest.jpg);
+            background-repeat: no-repeat;
+            border: 2px solid red;
+            background-size: cover;
+            background-position: center; 
+            /* crop and take middle */
+            background-attachment: fixed;
+       
+        }
+        .parent {
+            display: flex;
+            align-content: center;
+            justify-content: center;
+            align-items: center;
+        }
+        .child{
+             padding: 20px;
+            width: 350px;
+            height: 460px;
+            /* background-color:none;
+       
+            border: 1px solid red; */
+             border-radius: 10px;
+            background: rgba(255, 255, 255, 0.15); /* Semi-transparent white */
+            backdrop-filter: blur(10px);            
+            /* -webkit-backdrop-filter: blur(100px);      */
+            /* border: 1px solid rgba(255, 255, 255, 0.3); 
+            border-radius: 20px;                   
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37); 
+            color: #fff; */
+                        
+            
+        }
+        .btn{
+           
+           
+            width: 50%;
+            padding: 14px;
+            background: linear-gradient(135deg, #28a745, #218838); /* Green gradient */
+            border: none;
+            border-radius: 30px;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: opacity 0.2s ease;
+            box-shadow: 0 4px 15px rgba(40, 167, 69, 0.4);
+        }
+        .btn{
+            margin-top: 30px;
+            opacity: 0.9;
+           
+        }
+        .text{
+            margin-top: 100px;
+        }
+        .child  button{
+            margin-left: 25%;
+        }
+        .inputt{
+            box-sizing: border-box;
+            color: white;
+            padding:2px 10px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            background: transparent;
+            border-radius: 8px;
+            border: 1px solid white;
+            width: 100%;
+            height: 50px;
+            outline: none;
+        }
+        h3{
+            text-align: center;
+            color: white;
+        }
+        label{
+            color: rgb(136, 255, 0);
+        }
+       .chk{
+        width: 15px;
+        height: 15px;
+        
+
+       }
+       p{
+        display: flex;
+        gap: 5px;
+        justify-content: center;
+        color: white;
+        text-align: center;
+       }
+       /* .chk{
+        border: none;
+        border: 1px solid white;
+       } */
+       /* input[type="checkbox"]{
+        appearance: none;
+        width: 20px;
+        height: 20px;
+        border: 1px solid blue;
+       } */
+       .btn:hover{
+        background: radial-gradient(green);
+       }
+       .log{
+        
+        text-decoration-line: underline;
+        cursor: pointer;
+       }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child">
+            <form action="">
+                <h3>Please Login</h3>
+                <label for="">Username</label> <br>
+                <input class="inputt" type="text" name="" id="" placeholder="Enter username"> <br>
+                
+                <label for="">Email</label> <br>
+                <input class="inputt" type="text" name="" id="" placeholder="Enter email"><br>
+                <label for="">Password</label> <br>
+                <input class="inputt" type="password" name="" id="" placeholder="Enter password">
+                <input class="chk" type="checkbox" value="hello">
+                <label for="">Remember me</label>
+            </form>
+            
+            <button class="btn">Login</button>
+            <p><span>Don't have an account?</span><span class="log">Login</span></p>
+        </div>
+    </div>
+
+<!--     
+    <div class="text">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum iste perferendis minima cum, dolorum fugiat provident sequi aspernatur velit. Fugit blanditiis illum, repellat quod voluptate expedita voluptatem voluptates mollitia quam.
+        Quo deleniti maxime dignissimos, impedit assumenda amet veritatis perferendis! Necessitatibus quidem porro exercitationem. Praesentium quidem atque, odit minus doloribus libero nulla, accusamus nihil temporibus facere fuga debitis quasi nesciunt in?
+        Quidem, corporis? Amet reiciendis veniam id ut dignissimos explicabo consectetur asperiores. Perferendis sed ipsam voluptates provident quam vero cupiditate! Blanditiis harum, illo consequuntur nobis quasi error rem sint obcaecati soluta!
+        Similique doloribus dolor eaque pariatur accusantium facere impedit optio corrupti reprehenderit maiores esse nesciunt asperiores quis, itaque dolores aspernatur quisquam unde suscipit. Qui architecto ea natus delectus blanditiis sit ratione?
+        Iure officia dolorem, placeat laborum quasi beatae in id natus et, temporibus quod assumenda! Voluptate vel quo nam possimus ipsum beatae aspernatur facere deleniti velit. Praesentium ex exercitationem vitae! Obcaecati.
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt ab, similique delectus rerum debitis adipisci saepe! Voluptatum doloremque inventore cumque tenetur dicta ad omnis rerum a modi deleniti. Fugiat, repudiandae.
+        Sint consequuntur omnis doloremque corrupti dolorum, debitis aspernatur, autem nostrum eum sunt voluptatem voluptate dolor rem laborum modi repudiandae cumque, quisquam optio incidunt recusandae. Praesentium vel sequi impedit mollitia facere?
+        Culpa explicabo neque modi quam nobis rem aspernatur ipsam dolorem eius vitae ab, inventore aperiam in magnam repudiandae itaque doloribus voluptatum sed atque temporibus nulla? Maiores officia corporis voluptatibus odio.
+        Ad dolor aut quo molestias pariatur incidunt veritatis qui tempora fuga ut expedita animi consectetur ipsum velit autem esse, aliquid est dignissimos adipisci quos, consequuntur nemo? Eaque, quae? Nostrum, ad!
+        Dolorem excepturi perferendis natus optio architecto officiis voluptates explicabo labore fugit reiciendis deleniti adipisci ad eum, sequi veniam accusantium voluptas numquam unde ducimus in! Distinctio esse odio temporibus qui ipsa.
+        Ad, maxime nulla nam natus ipsam laboriosam non corporis. Saepe veniam dicta quisquam nam magni, consequuntur animi assumenda sed ad qui accusamus esse, placeat voluptatibus mollitia nihil et deserunt quia?
+        Quam assumenda quibusdam possimus voluptas, corrupti aliquid porro necessitatibus, beatae deleniti id aliquam ut ipsum adipisci, eius dolor molestias repudiandae quaerat dolores similique labore veritatis? Debitis nihil voluptatum minus. Placeat!
+        Odio ea laborum assumenda mollitia esse iure deserunt ullam perferendis, totam maiores fuga unde vel distinctio sequi modi nobis necessitatibus aut velit praesentium. Nihil optio ipsa itaque nostrum est suscipit?
+        Culpa, exercitationem dolorem voluptates natus aperiam voluptatem placeat provident possimus perferendis dolor quas quos similique asperiores mollitia quod ratione quam incidunt libero ducimus non omnis harum? Qui quas non nobis?
+        Beatae dolorum iste quis sequi molestias nesciunt eveniet, exercitationem repellendus recusandae ipsum laudantium reprehenderit unde excepturi earum velit quisquam explicabo quaerat ut nihil debitis animi consectetur vel corrupti dignissimos. Dignissimos.
+        Voluptates enim distinctio, voluptatem voluptatum repudiandae ex asperiores quo! Natus inventore, libero incidunt iste accusamus amet, delectus laudantium reprehenderit quos placeat sunt aspernatur perferendis alias doloribus et odit! Tempore, ab!
+        Consequuntur, a quos eum itaque iusto corporis doloribus nihil cum quis, soluta vel magnam ipsum minima! Labore eius doloribus aliquam. Doloribus nesciunt corporis culpa quaerat! Tempora beatae maxime fuga fugit.
+        Facere corrupti sequi incidunt cum eos officia debitis voluptatibus similique non tempore unde accusantium error cumque voluptas nobis voluptatem, obcaecati, molestias iusto sapiente, dicta culpa quidem! Amet temporibus voluptatem quos?
+        Harum hic dolore ex consequatur quas quis modi tenetur? Reiciendis, facere? Repellat architecto magni beatae rem consectetur, eius asperiores qui, id quod aperiam obcaecati facilis ab repudiandae deleniti, explicabo aut?
+        Fugit beatae explicabo illum voluptas vel laboriosam ducimus voluptatibus sit ea nostrum? Molestias cumque omnis nemo temporibus vel vero! Corporis at culpa mollitia reiciendis quod officia et, sit repudiandae consequuntur.
+        Rem iusto consequatur eos doloribus eius harum reiciendis ad, praesentium eligendi laborum. Sunt, earum vel illum nostrum corrupti quidem dolores totam repudiandae aliquid, pariatur cupiditate sed tenetur. Temporibus, eum doloribus.
+        Enim, debitis? Omnis, dolores! Suscipit quo laborum iure, non laudantium atque rem molestias quas obcaecati ea repellat dolores libero, perspiciatis recusandae! In quasi magnam, itaque molestiae enim aliquam fuga voluptas.
+        Odit qui explicabo tempora minima neque earum molestias reprehenderit necessitatibus excepturi quibusdam numquam in architecto quam laboriosam, quis quos? Deserunt cumque tempore dignissimos commodi nobis ullam tenetur numquam reprehenderit dolorum?
+        Sint quam nam et incidunt voluptas ad eius vitae facere dolore dolorum placeat fugit aliquid dolorem perspiciatis nostrum quis nihil, velit asperiores, porro ex ipsa atque ut pariatur! Itaque, nobis?
+        Amet ut eum quasi, earum eligendi voluptatum reprehenderit voluptates hic at laboriosam possimus suscipit nam eius aliquam, velit distinctio dolore, molestiae consequatur sapiente ipsa. Porro autem vitae voluptates magni atque.
+    </div> -->
+</body>
+</html>

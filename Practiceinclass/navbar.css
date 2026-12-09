@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    padding: 10px 10px ;
+    width: 100%;
+    height: auto;
+    background-color: rgb(255, 230, 0);
+}
+.Item li{
+    padding: 10px;
+    background-color: green;
+}
+.Item a{
+     transform: 0.5s;
+    color: rgb(98, 34, 235);
+    font-size: 40px;
+    font-weight: bold;
+    /* background-color: red; */
+    text-decoration: none;
+    text-shadow: -10px 3px 20px rgb(125, 55, 223);
+}
+.Item ul,li{
+    padding: 10px;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.navbar{
+    position: sticky;
+    top: 0;
+}
+p{
+    text-align: justify;
+}

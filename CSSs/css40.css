@@ -1,0 +1,92 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.head{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100px;
+    background: blueviolet;
+    margin-bottom: 3px;
+}
+h4{
+    color: white;
+}
+h4::before{
+    content: "😂";
+}
+.navigate{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100px;
+    background-color: greenyellow;
+    margin-bottom: 3px;
+}
+.twosec{
+    width: 100%;
+    height: 150px;
+    /* background-color: rgb(0, 0, 0); */
+    display: flex;
+    gap: 3px;
+    align-items: center;
+    justify-content: space-between;
+   margin-bottom: 3px;
+}
+.conAndSec{
+    width: 100%;
+    height: 150px;
+    /* background-color: rgb(107, 24, 24); */
+    display: wrap;
+    align-items: center;
+    justify-content: center;
+    
+}
+.aside{
+    width:16%;
+    height: 150px;
+    background-color: green;
+}
+
+ .content{
+    width: 100%;
+    height: 73.5px;
+    background-color: red;
+    margin-bottom: 3px;
+}
+.section{
+    width: 100%;
+    height: 73.5px;
+    background-color: rgb(0, 234, 255);
+} 
+.aside{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.content{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.section{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin-top: 3px; */
+    width: 100%;
+    height: 100px;
+    background-color: rgb(143, 0, 220);
+
+}
+

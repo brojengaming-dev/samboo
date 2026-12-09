@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       button:active{
+        /* this scale from 1 to 2 bigger and 1 to 0 smaller  */
+        transform: scale(1.1); 
+       }
+       .txt:focus{
+        /* color: red; */
+        outline: none;
+        border: 2px solid blue;
+       }
+       .txt{
+        outline: none;
+        border: 1px solid black;
+       }
+    </style>
+</head>
+<body>
+    <button>active hover</button>
+    <input class="txt" type="text" placeholder="click to focus">
+</body>
+</html>

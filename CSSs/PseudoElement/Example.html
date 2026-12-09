@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h2::before{
+            content: "";
+           color: red;
+        }
+        .nav-link {
+    text-decoration: none;
+    position: relative;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background: red;
+    bottom: -5px;
+    left: 0;
+    transition: 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+p::before {
+    content: "❤️ ";
+}
+
+p::after {
+    content: " 👋";
+}
+p::first-letter{
+    font-size: 50px;
+}
+p::first-line{
+    font-weight: bold;
+    color: yellow;
+}
+p::selection{
+    background-color: green;
+    color: red;
+}
+input::placeholder{
+    color: yellow;
+    font-style: italic;
+}
+    </style>
+</head>
+<body>
+    <p>Hello</p>
+    <h2>element Before</h2>
+    <h2>element After</h2>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse eveniet numquam tenetur necessitatibus iste odio, laborum iusto ducimus. Quam molestias natus obcaecati delectus. Minus voluptate voluptas, eaque laudantium ea fuga.
+    Cupiditate neque repellendus possimus eveniet ad voluptates fugiat praesentium, ipsum, modi, et aliquid adipisci? Obcaecati nam delectus facilis inventore? Veniam provident laborum dolorum dolore commodi quia nulla, impedit expedita delectus.
+    Quisquam in rem provident voluptatum minus numquam impedit magnam velit tenetur sint esse optio, quibusdam ipsum aut excepturi repellat quidem. Magni, sequi natus? Fugit, animi officiis tempora a accusamus illo?</p>
+
+    <input type="text" placeholder="Enter your username">
+
+    <a href="#" class="nav-link">Home</a>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  .back { 
+   width: 200px;
+   height: 200px;
+   background-color: yellow;
+   position:absolute;
+   top: 40px;
+   z-index: 90;
+    }
+  .front { 
+   width: 200px;
+   height: 200px;
+   background-color: red;
+   position: absolute;
+    left: 40px;
+    z-index: 10;
+
+      }
+      .parent{
+      width: 200px;
+      height: 200px;
+      background-color: rgb(102, 0, 255);
+      position: absolute;
+      top: 150px;
+      left: 20px;
+      z-index: 0;
+
+      }
+</style>
+</head>
+<body>
+  <div class="back"></div>
+  <div class="front"></div>
+  <div class="parent"></div>
+</body>
+</html>
